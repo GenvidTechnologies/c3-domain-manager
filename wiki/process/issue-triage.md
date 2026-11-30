@@ -1,6 +1,6 @@
 ---
 type: practice-note
-stale_after: 2026-11-25
+stale_after: 2027-02-28
 ---
 
 # Issue Triage Conventions
@@ -92,6 +92,13 @@ per-item approval.
 Express a dependency with a comment on the blocked issue: `Blocked by #<id>`
 (optionally `Blocks #<id>` on the other). For umbrellas, list dependencies as a
 GitHub task-list under a `Depends on` heading.
+
+A related issue that blocks nothing, such as the same fix in
+another repository, goes in the body as a
+`Relates to <owner>/<repo>#<N>` line of its own. On 2026-11-29
+(#99), the `issue-refs.mjs extract` check of gvt-dev 6.4.0 read
+that line as `relates-to`, and read no reference from
+`Relates to` in the middle of a line.
 
 ## Mutation recipes
 
