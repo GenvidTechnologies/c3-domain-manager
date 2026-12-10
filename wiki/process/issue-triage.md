@@ -80,6 +80,13 @@ checkboxes referencing new issues) when the parent is a tracking umbrella; prefe
 **separate issues** when the parts share no parent. Keep the original as the
 canonical/umbrella and move each split-out concern's detail into its own issue.
 
+An open design question inside a ready change ("consider whether …", with no
+acceptance criterion) is a split candidate. Move it to its own issue, whose
+acceptance criteria ask for a recorded decision, and name that issue as out of
+scope in the original. On 2026-12-10, #102 (list family members in the domain
+index) was split this way from #103 (whether cross-domain family membership is a
+dependency edge).
+
 ## Duplicates
 
 Policy: **link, do not auto-close.** For a duplicate cluster, choose the canonical
